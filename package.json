@@ -1,0 +1,7 @@
+{
+  "name": "spraakcoach-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpraakCoach MVP — AI Pitch & Presentatie Coach met Gemini API en Supabase",
+  "type": "module"
+}
